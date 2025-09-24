@@ -1,0 +1,7 @@
+Les Briefs 1 et 2 ont pour objectif de garantir la fiabilité et la qualité d’un projet backend Express 
+en environnement local. Le Brief 1 permet de tester les modèles de données (User, Post) de manière isolée 
+grâce à Jest, en validant leur logique métier sans dépendance à une base réelle. Le Brief 2 étend cette validation 
+à l’ensemble de l’API, en testant les routes, les contrôleurs et le middleware d’authentification JWT avec 
+Supertest, comme si un utilisateur réel interagissait avec l’application. Ensemble, ces deux briefs posent les 
+fondations d’un projet robuste, reproductible et pédagogique, prêt à être documenté, connecté à une base PostgreSQL 
+ou intégré dans une application mobile ou web.
